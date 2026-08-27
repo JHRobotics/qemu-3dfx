@@ -23,16 +23,16 @@ Simple guide to apply the patch:<br>
 (using `00-qemu92x-mesa-glide.patch`)
 
     $ mkdir ~/myqemu && cd ~/myqemu
-    $ git clone https://github.com/kjliew/qemu-3dfx.git
+    $ git clone https://github.com/Guldsteam/qemu-3dfx.git
     $ cd qemu-3dfx
-    $ wget https://download.qemu.org/qemu-9.2.2.tar.xz
-    $ tar xf qemu-9.2.2.tar.xz
-    $ cd qemu-9.2.2
+    $ wget https://download.qemu.org/qemu-11.1.0.tar.xz
+    $ tar xf qemu-11.1.0.tar.xz
+    $ cd qemu-11.1.0
     $ rsync -r ../qemu-0/hw/3dfx ../qemu-1/hw/mesa ./hw/
     $ patch -p0 -i ../00-qemu92x-mesa-glide.patch
     $ bash ../scripts/sign_commit
     $ mkdir ../build && cd ../build
-    $ ../qemu-9.2.2/configure && make
+    $ ../qemu-11.1.0/configure && make
 
 ## Building Guest Wrappers
 **Requirements:**
